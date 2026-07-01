@@ -1,0 +1,25 @@
+<component name="ArtifactManager">
+  <artifact type="exploded-war" build-on-make="true" name="GreetingServletApp:war exploded">
+    <output-path>$PROJECT_DIR$/out/artifacts/GreetingServletApp_war_exploded</output-path>
+    <root id="root">
+      <element id="directory" name="WEB-INF">
+        <element id="directory" name="classes">
+          <element id="module-output" name="GreetingServletApp" />
+        </element>
+        <element id="directory" name="lib">
+          <element id="file-copy" path="$PROJECT_DIR$/../../spring-context-6.1.6.jar" />
+          <element id="file-copy" path="$PROJECT_DIR$/../../spring-expression-6.1.6.jar" />
+          <element id="file-copy" path="$PROJECT_DIR$/../../postgresql-42.7.3.jar" />
+          <element id="file-copy" path="$PROJECT_DIR$/../../spring-tx-6.1.6.jar" />
+          <element id="file-copy" path="$PROJECT_DIR$/../../spring-jdbc-6.1.6.jar" />
+          <element id="file-copy" path="$PROJECT_DIR$/../../spring-aop-6.1.6.jar" />
+          <element id="file-copy" path="$PROJECT_DIR$/../../commons-logging-1.2.jar" />
+          <element id="file-copy" path="$PROJECT_DIR$/../../spring-beans-6.1.6.jar" />
+          <element id="file-copy" path="$PROJECT_DIR$/../../spring-core-6.1.6.jar" />
+          <element id="file-copy" path="$PROJECT_DIR$/../../spring-web-6.1.6.jar" />
+        </element>
+      </element>
+      <element id="javaee-facet-resources" facet="GreetingServletApp/web/Web" />
+    </root>
+  </artifact>
+</component>
