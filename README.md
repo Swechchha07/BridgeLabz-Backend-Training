@@ -21,7 +21,7 @@ git checkout <branch-name>
 
 ## Tech Stack (common to both apps)
 
-- **Java** (Jakarta EE / `jakarta.servlet-api`)
+- **Java** 
 - **Servlets & JSP** for the web layer
 - **Spring Framework** (Core, Beans, Context, AOP, Expression, Web) for dependency injection
 - **Apache Tomcat** as the servlet container
